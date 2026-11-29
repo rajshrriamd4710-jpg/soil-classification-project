@@ -7,4 +7,5 @@ pillow
 matplotlib
 scikit-learn
 opencv-python
-plotly.express as px
+plotly
+
